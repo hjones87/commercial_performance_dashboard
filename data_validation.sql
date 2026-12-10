@@ -295,7 +295,7 @@
             oi.order_item_id,
             oi.product_id,
             oi.seller_id,
-            oi.price,
+            oi.price as revenue,
             oi.freight_value,
             r.review_score AS order_review_score
         FROM orders o
